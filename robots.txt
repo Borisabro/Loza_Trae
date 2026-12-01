@@ -1,0 +1,10 @@
+# Правила для поисковых роботов
+# ВАЖНО: замените example.ru на ваш настоящий адрес сайта.
+
+User-agent: *
+Allow: /
+Disallow: /spasibo.html
+Disallow: /tools/
+Disallow: /README.md
+
+Sitemap: https://example.ru/sitemap.xml

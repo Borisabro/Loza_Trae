@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Лоза">
+  <rect width="64" height="64" rx="14" fill="#FBF7F0"/>
+  <circle cx="32" cy="32" r="21" fill="none" stroke="#9C6B3F" stroke-width="2.6"/>
+  <path d="M32 11c7 7 10.5 14 10.5 21S39 46 32 53" fill="none" stroke="#7C8B5B" stroke-width="2.2"/>
+  <path d="M32 11c-7 7-10.5 14-10.5 21S25 46 32 53" fill="none" stroke="#7C8B5B" stroke-width="2.2"/>
+  <path d="M11 32h42" stroke="#9C6B3F" stroke-width="2.2" opacity=".65"/>
+</svg>
