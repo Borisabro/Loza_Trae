@@ -32,7 +32,7 @@ window.SITE_CONTACTS = {
      куда человеку проще написать вам.
      Пустые строки на сайте просто не показываются.                    */
 
-  ссылка_telegram:      "https://t.me/love_is_love_but",   // например: "https://t.me/loza_i_svet"
+  ссылка_telegram:      "https://t.me/Vesta_nata",   // например: "https://t.me/loza_i_svet"
   ссылка_vk:            "",   // например: "https://vk.com/loza_i_svet"
   ссылка_max:           "https://max.ru/79188911619",   // например: "https://max.ru/79188911620"
   ссылка_whatsapp:      "https://wa.me/79188911619",   // ссылка вида "https://wa.me/79188911620"
