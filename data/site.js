@@ -18,7 +18,7 @@ window.SITE_INFO = {
   телефон:        "+7 918 891-16-19",     // ваш телефон: "+7 900 123-45-67"
   почта:          "zendiv@mail.ru",         // ваша почта для заявок
   whatsapp:       "https://wa.me/79188911619",   // ссылка вида https://wa.me/79001234567
-  telegram:       "https://t.me/@Vesta_nata",                     // ссылка вида https://t.me/ваш_ник
+  telegram:       "https://t.me/Vesta_nata",                     // ссылка вида https://t.me/ваш_ник
   vk:             "",                        // ссылка вида https://vk.com/ваша_страница
   max:            "https://max.ru/79188911619",                        // ссылка на профиль в мессенджере MAX
   одноклассники:  "",                        // https://ok.ru/...  (можно оставить пустым)
